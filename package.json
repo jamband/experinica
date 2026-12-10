@@ -10,16 +10,16 @@
     "clean": "node scripts/clean.js"
   },
   "dependencies": {
-    "@biomejs/biome": "2.6.7",
-    "@tanstack/react-router": "1.170.46",
-    "@types/node": "24.19.2",
-    "@types/react": "19.3.0",
+    "@biomejs/biome": "2.6.10",
+    "@tanstack/react-router": "1.171.0",
+    "@types/node": "24.19.4",
+    "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.3.0",
+    "@vitejs/plugin-react": "6.3.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "the-new-css-reset": "1.11.3",
     "typescript": "7.0.2",
-    "vite": "8.3.8"
+    "vite": "8.4.1"
   }
 }
